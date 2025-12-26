@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejercicio 6</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      font-family: Arial, sans-serif;
+      background: #15065b;
+      color: white;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 16px;
+      text-align: center;
+      border-top: 1px solid #373636;
+      border-bottom: 1px solid #373636;
+      font-size: 60px;
+    }
+
+    h3 {
+      font-family: 'Georgia', serif; 
+      font-size: 25px; 
+      font-weight: 600; 
+      margin-left: 20px; 
+      margin-top: 20px;
+    }
+
+    p {
+      font-family: 'Georgia', serif; 
+      font-size: 18px; 
+      margin-left: 20px;     
+    }
+
+    .navbar {
+      background-color: #373636 !important; /* Gris original */
+      padding: 0;
+    }
+
+    .nav-link {
+      color: white !important;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      padding: 15px 25px !important;
+      text-transform: uppercase;
+      font-size: 14px;
+    }
+
+    .nav-link:hover {
+      background-color: #4a4a4a;
+      color: #bbda73 !important;
+    }
+
+    @media (min-width: 992px) {
+      .navbar-nav {
+        width: 100%;
+        justify-content: center;
+      }
+      .dropdown-menu {
+        position: absolute !important;
+        margin-top: 0;
+      }
+      .nav-item.dropdown:hover .dropdown-menu {
+        display: block;
+      }
+    }
+
+    .dropdown-menu {
+      border: none;
+      border-top: 3px solid #bbda73;
+      border-radius: 0;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    .dropdown-item:hover {
+      background-color: #f8f9fa;
+      color: #bbda73;
+    }
+
+    .navbar-toggler {
+      border-color: rgba(255,255,255,0.3);
+      margin: 5px;
+    }
+    .navbar-toggler-icon {
+      filter: invert(1);
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>PHP Exercises</h1>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPHP">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPHP">
+        <ul class="navbar-nav">
+          
+          <!-- 1º Pestaña -->
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Configuración BD</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="db_connect.php">Conectar servidor</a></li>
+              <li><a class="dropdown-item" href="db_create.php">Crear base de datos</a></li>
+              <li><a class="dropdown-item" href="table_create_guests.php">Crear tabla MyCars</a></li>
+              <li><a class="dropdown-item" href="table_check_exists.php">Verificar existencia de tabla</a></li>
+              <li><a class="dropdown-item" href="table_drop.php">Borrar tabla MyCars</a></li>
+              <li><a class="dropdown-item" href="db_drop.php">Borrar base de datos</a></li>
+            </ul>
+          </li>
+
+          <!-- 2º Pestaña -->
+        
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Operaciones registros</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="data_insert_single.php">Insertar registro simple</a></li>
+              <li><a class="dropdown-item" href="data_insert_single_get_last_id.php">Insertar simple + Ver ID</a></li>              
+              <li><a class="dropdown-item" href="data_insert_multiple_prepared.php">Insertar múltiple preparado</a></li>
+              <li><a class="dropdown-item" href="data_count.php">Contar vehículos totales</a></li>
+              <li><a class="dropdown-item" href="data_select_all.php">Visualizar toda la flota</a></li>
+              <li><a class="dropdown-item" href="data_select_orderby.php">Listado ordenado por marca</a></li>
+            </ul>
+          </li>
+
+          <!-- 3º Pestaña -->
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Acciones Interactivas</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="formulario.php">Añadir vehículo manualmente</a></li>
+              <li><a class="dropdown-item" href="formulariofiltroapellido.php">Filtrado por modelo</a></li>
+              <li><a class="dropdown-item" href="datosordenadosformulario.php">Imprimir listado (ASC / DESC)</a></li>
+              <li><a class="dropdown-item" href="idformulario.php">Eliminar vehículo por ID</a></li>
+              <li><a class="dropdown-item" href="actualizarapellidoformulario.php">Actualizar matrícula de vehículo</a></li>
+            </ul>
+          </li>
+
+          <!-- 4º Pestaña -->
+
+          <li class="nav-item">
+            <a class="nav-link" href="4desconectar.php">Desconectar</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
